@@ -1,0 +1,8 @@
+flask
+gunicorn
+pandas
+openpyxl
+python-docx
+qrcode[pil]
+Pillow
+requests
